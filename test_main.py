@@ -17,13 +17,13 @@ from main import ENTRY_TEXT as shipped
 
 FINAL_TEXT = (
     "Love, I still see your half-past-one text, shoes on at the edge of your "
-    "bed: tell me I am not an idiot for buying. I sat there too, phone bright, "
-    "tap tap, up for ten minutes, sick by morning. You are not an idiot. You "
-    "only wanted not to feel left behind for one night. That is human, not "
-    "daft. What I keep now is saying the because out loud before money moves: "
-    "because I do not want to feel left behind tonight. Text me yours whole "
-    "before you tap buy again, love. Then buy small or sleep, your call. "
-    "I will read it back without flinching."
+    "bed: tell me I am not an idiot for buying. I sat there too, phone bright "
+    "in my face, tap tap, awake ten minutes, sick by morning. You are not an "
+    "idiot. You only wanted not to feel left behind for one night. That is "
+    "human, not daft. What I keep now is saying the because out loud before "
+    "money moves: because I do not want to feel left behind tonight. Text me "
+    "yours whole before you tap buy again, love. Then buy small or sleep, "
+    "your call. I will read it back without flinching."
 )
 
 BANNED = [
@@ -55,7 +55,7 @@ def verify_final() -> None:
 def verify_lesson() -> None:
     assert "shoes on at the edge of your bed" in shipped
     assert "tell me I am not an idiot for buying" in shipped
-    assert "tap tap, up for ten minutes, sick by morning" in shipped
+    assert "tap tap, awake ten minutes, sick by morning" in shipped
     assert "You are not an idiot" in shipped
     assert "saying the because out loud before money moves" in shipped
     assert "because I do not want to feel left behind tonight" in shipped

@@ -9,7 +9,7 @@ of saying the because out loud before money moves.
 from pathlib import Path
 
 ENTRY_TEXT = (
-    "Love, I still see your half-past-one text, shoes on at the edge of your bed: tell me I am not an idiot for buying. I sat there too, phone bright, tap tap, up for ten minutes, sick by morning. You are not an idiot. You only wanted not to feel left behind for one night. That is human, not daft. What I keep now is saying the because out loud before money moves: because I do not want to feel left behind tonight. Text me yours whole before you tap buy again, love. Then buy small or sleep, your call. I will read it back without flinching."
+    "Love, I still see your half-past-one text, shoes on at the edge of your bed: tell me I am not an idiot for buying. I sat there too, phone bright in my face, tap tap, awake ten minutes, sick by morning. You are not an idiot. You only wanted not to feel left behind for one night. That is human, not daft. What I keep now is saying the because out loud before money moves: because I do not want to feel left behind tonight. Text me yours whole before you tap buy again, love. Then buy small or sleep, your call. I will read it back without flinching."
 )
 assert 1 <= len(ENTRY_TEXT) <= 700 and ENTRY_TEXT.strip() == ENTRY_TEXT
 
